@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/tgct-workbench",
+  "title": "小腱宝 · 腱鞘巨细胞瘤与 PVNS 工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/tgct-workbench",
+  "description": "面向腱鞘巨细胞瘤/色素沉着绒毛结节性滑膜炎（TGCT/PVNS）患者与骨软组织肿瘤随访的全周期个人健康工作台",
+  "slug": "tgct-workbench",
+  "targetUsers": "弥漫型/局限型 TGCT（PVNS）患者、骨与软组织肿瘤专科随访医师",
+  "scenario": "受累大关节 MRI TVS 肿瘤体积评分、ROM 活动度、PRO 疼痛僵硬与 CSF1R 抑制剂胆汁淤积性肝毒性监测全周期随访",
+  "completion": "首诊与关节受累原话、TGCT 全景看板、9大指标分组追踪（含5点一图秀与离散散点）、滑膜切除/靶向记录与临床试验精准匹配",
+  "coreFlow": [
+    "建档/导入",
+    "局限/弥漫型分型与关节受累",
+    "TVS 负荷/ROM 与肝毒性一图秀",
+    "滑膜切除/CSF1R 靶向记录",
+    "临床试验与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}

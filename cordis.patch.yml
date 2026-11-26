@@ -1,0 +1,5 @@
+- insert:
+    - id: tgct-main
+      name: "@xyb-community/tgct-workbench"
+      config:
+        root: !!js dshHomePath('tgct')
